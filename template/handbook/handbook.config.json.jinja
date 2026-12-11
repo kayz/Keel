@@ -1,0 +1,29 @@
+{
+  "project": "{{ project_name }}",
+  "refreshCommand": "pnpm handbook",
+  "vitestResultsFile": "handbook/.vitest-results.json",
+  "steps": [
+    {
+      "id": "overview",
+      "badge": "开始前 · 30 秒",
+      "title": "验收路线图与产品边界",
+      "oneLiner": "{{ project_description or '本向导带你按真实操作完成功能验收，无需阅读代码，同时可直接切换为纯净用户手册。' }}",
+      "manualSteps": [
+        "确认顶部自动测试徽章为通过状态。",
+        "按左侧步骤顺序操作并勾选；若某步不满意，直接在该步批注框写一句大白话。",
+        "完成后点击右上角「复制验收报告」发回给 Agent 迭代或签收。"
+      ],
+      "commands": [
+        { "label": "重跑测试并刷新本验收页", "cmd": "pnpm handbook" }
+      ],
+      "checks": [
+        { "id": "ov-1", "text": "已确认本版本范围与「不做什么」边界" }
+      ],
+      "notDoing": [
+        "见 docs/intent.md 中的「不做什么」清单"
+      ],
+      "decisionsMadeForYou": [],
+      "testPrefixes": []
+    }
+  ]
+}

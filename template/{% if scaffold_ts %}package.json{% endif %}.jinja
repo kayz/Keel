@@ -12,6 +12,7 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "test": "vitest run",
+    "handbook": "vitest run --reporter=json --outputFile=handbook/.vitest-results.json && node tools/handbook/generate.mjs",
     "mutation": "stryker run"
   },
   "devDependencies": {
